@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a0000;
+    padding: 15px 30px;
+    border-bottom: 2px solid red;
+}
+
+.logo img {
+    height: 50px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+}
+
+header ul li {
+    margin-left: 25px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header ul li a:hover {
+    color: red;
+}
+
+/* Main Section */
+main {
+    height: 80vh;
+    background: 
+        linear-gradient(135deg, rgba(139, 0, 0, 0.8), rgba(0, 0, 0, 0.9)),
+        url("/img/sugu.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Center Image */
+main img {
+    width: 120px;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Text */
+main p {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #ff4d4d;
+    animation: slideUp 1.5s ease;
+}
+
+/* Search Box */
+main input {
+    padding: 12px 20px;
+    width: 250px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    transition: 0.3s;
+}
+
+main input:focus {
+    width: 300px;
+    box-shadow: 0 0 10px red;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 12px;
+    background: #1a0000;
+    border-top: 2px solid red;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
